@@ -1,0 +1,12 @@
+name: Local Qwen Coder
+version: 1.0.0
+schema: v1
+models:
+  - name: Qwen 2.5 Coder (Local)
+    provider: ollama
+    model: qwen2.5-coder:7b-instruct-q3_K_M
+    apiBase: http://localhost:11434
+    roles:
+      - chat
+      - edit
+      - apply
